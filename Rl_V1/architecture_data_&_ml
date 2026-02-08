@@ -1,0 +1,48 @@
+digraph "Architecture Data & ML" {
+	graph [fontcolor="#2D3436" fontname="Sans-Serif" fontsize=15 label="Architecture Data & ML" nodesep=0.60 pad=2.0 rankdir=TB ranksep=0.75 splines=ortho]
+	node [fixedsize=true fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13 height=1.4 imagescale=true labelloc=b shape=box style=rounded width=1.4]
+	edge [color="#7B8894"]
+	"82777061de674a56a430405c64665988" [label="Utilisateurs UE" height=1.9 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/client\users.png" shape=none]
+	"26e4811c56d447af811895e85bead8b9" [label="Apps Web / Mobile" height=1.9 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/compute\server.png" shape=none]
+	f3dc2b598c38460fbd465c230a3b525d [label="Event Streaming
+(Event Hubs / Bus)" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/queue\kafka.png" shape=none]
+	"8fb8f5a2be19474daabb490924a74930" [label="ETL / ELT
+(Data Factory)" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/programming/language\python.png" shape=none]
+	"65cb9e6fb8274aa2a25faf5c51c30156" [label="ZONE RAW / BRONZE
+Data Lake Cloud" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/database\postgresql.png" shape=none]
+	"93b92db10e8441d3a7cc5d81dbc6fe24" [label="ZONE CURATED / SILVER
+Données fiables" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/database\postgresql.png" shape=none]
+	f994f91028034210b413f7667fc5e7c4 [label="ZONE ANALYTICS / GOLD
+Données prêtes IA / BI" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/database\postgresql.png" shape=none]
+	"8c05bdc1fd8c49d9aa566c9919c12901" [label="Nettoyage / Normalisation / Enrichissement" height=1.9 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/analytics\spark.png" shape=none]
+	"9926944d58e24cd393774acd4bcb75bf" [label="FEATURE STORE
+Variables IA versionnées" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/inmemory\redis.png" shape=none]
+	"91024d4d0f8a46c7a5f3c8c30a35eaae" [label="ENVIRONNEMENT ML
+Notebooks & Pipelines" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/programming/language\python.png" shape=none]
+	"0703a1fe24384db2b1b3fcad1ce0b8c8" [label="MODEL REGISTRY
+Modèles versionnés / Métriques" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/programming/language\python.png" shape=none]
+	"9bae250331644273ac9045575a3a666b" [label="DÉPLOIEMENT MODÈLES
+API d’inférence" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/compute\server.png" shape=none]
+	"344f16286fbf4bdba1a1e028c4dc77c7" [label="Site e-commerce
+Reco / fraude" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/compute\server.png" shape=none]
+	d44201bf0b7a4292ad9460b4934f23d9 [label="Apps internes
+Marketing / BI" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/compute\server.png" shape=none]
+	d96f5b6d3af44699af642d0bfdd67630 [label="LOGS & MONITORING
+Logs app, data, ML" height=2.3 image="C:\Users\andra\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\resources/onprem/monitoring\prometheus.png" shape=none]
+	"82777061de674a56a430405c64665988" -> "26e4811c56d447af811895e85bead8b9" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"26e4811c56d447af811895e85bead8b9" -> f3dc2b598c38460fbd465c230a3b525d [label="événements temps réel, clics" dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	f3dc2b598c38460fbd465c230a3b525d -> "65cb9e6fb8274aa2a25faf5c51c30156" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"8fb8f5a2be19474daabb490924a74930" -> "65cb9e6fb8274aa2a25faf5c51c30156" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"65cb9e6fb8274aa2a25faf5c51c30156" -> "8c05bdc1fd8c49d9aa566c9919c12901" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"8c05bdc1fd8c49d9aa566c9919c12901" -> "93b92db10e8441d3a7cc5d81dbc6fe24" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"93b92db10e8441d3a7cc5d81dbc6fe24" -> f994f91028034210b413f7667fc5e7c4 [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	f994f91028034210b413f7667fc5e7c4 -> "9926944d58e24cd393774acd4bcb75bf" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"9926944d58e24cd393774acd4bcb75bf" -> "91024d4d0f8a46c7a5f3c8c30a35eaae" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"91024d4d0f8a46c7a5f3c8c30a35eaae" -> "0703a1fe24384db2b1b3fcad1ce0b8c8" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"0703a1fe24384db2b1b3fcad1ce0b8c8" -> "9bae250331644273ac9045575a3a666b" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"9bae250331644273ac9045575a3a666b" -> "344f16286fbf4bdba1a1e028c4dc77c7" [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"9bae250331644273ac9045575a3a666b" -> d44201bf0b7a4292ad9460b4934f23d9 [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"26e4811c56d447af811895e85bead8b9" -> d96f5b6d3af44699af642d0bfdd67630 [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"65cb9e6fb8274aa2a25faf5c51c30156" -> d96f5b6d3af44699af642d0bfdd67630 [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+	"91024d4d0f8a46c7a5f3c8c30a35eaae" -> d96f5b6d3af44699af642d0bfdd67630 [dir=forward fontcolor="#2D3436" fontname="Sans-Serif" fontsize=13]
+}
